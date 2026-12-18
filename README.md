@@ -1,3 +1,28 @@
+# Hey, I'm Joaquin
+
+My name is Joaquin Welch, I am currently a junior at Texas A&M studying Electronic Systems Engineering Technology (ESET), and I'm from Austin, TX. I am working towards a career in embedded systems and firmware, and lately I've been getting really interested in embedded security as well.
+
+The ESET department has given me a strong base, with a lot of my coursework based around C, digital electronics, microcontroller architecture, working with different MCU boards, etc. I actually just finished up ESET 349, which was essentially an Arm assembly class working with STM32, and that is a big part of what got me into the low level side of things.
+
+This past summer I interned at Samsung's Taylor fab, where I worked on the controls side validating production equipment and automating equipment mapping with Python and SQL.
+
+Outside of that I love to work with my own STM32 and Arduino boards and see what I can do with them. Most recently I built a custom bootloader over UART on my STM32 Nucleo board:
+
+**[stm32f401-bootloader](https://github.com/JoaquinWelch/stm32f401-bootloader)** - bootloader for the Nucleo-F401RE with CRC checked firmware updates and a Python script to flash new firmware
+
+Next I want to add secure boot (signature verification) to it.
+
+A lot of my older repos are from before I switched my focus to embedded, so they're mainly CS/ML class projects and random stuff, but I'm leaving them up.
+
+### Tools I use
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Arm](https://img.shields.io/badge/Arm_Assembly-0091BD?style=flat&logo=arm&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+STM32CubeIDE, Keil, STM32CubeProgrammer, PuTTY
+
+### Contact
+Feel free to reach out on LinkedIn!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/Joaquin-Welch)
 # 💫 About Me:
 Joaquin Welch, Austin, Texas<br><br>ML/DL
 
