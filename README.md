@@ -1,4 +1,4 @@
-null# Hey, I'm Joaquin
+# Hey, I'm Joaquin
 
 My name is Joaquin Welch, I am currently a junior at Texas A&M studying Electronic Systems Engineering Technology (ESET), and I'm from Austin, TX. I am working towards a career in embedded systems and firmware, and lately I've been getting really interested in embedded security as well.
 
