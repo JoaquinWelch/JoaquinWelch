@@ -4,7 +4,7 @@ My name is Joaquin Welch, I am currently a junior at Texas A&M studying Electron
 
 The ESET department has given me a strong base, with a lot of my coursework based around C, digital electronics, microcontroller architecture, working with different MCU boards, etc. I actually just finished up ESET 349, which was essentially an Arm assembly class working with STM32, and that is a big part of what got me into the low level side of things.
 
-This past summer I interned at Samsung's Taylor fab, where I worked on the controls side validating production equipment and automating equipment mapping with Python and SQL.
+This past summer I was a controls engineering intern on site at Samsung's Taylor fab, working on the Toxic Gas Monitoring System. I wrote Python scripts to pull tag data from CAD files, managed the tag databases, and helped with commissioning out in the fab.
 
 Outside of that I love to work with my own STM32 and Arduino boards and see what I can do with them. Most recently I built a custom bootloader over UART on my STM32 Nucleo board:
 
@@ -22,4 +22,4 @@ STM32CubeIDE, Keil, STM32CubeProgrammer, PuTTY
 ### Contact
 Feel free to reach out on LinkedIn!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/Joaquin-Welch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joaquinwelch)
