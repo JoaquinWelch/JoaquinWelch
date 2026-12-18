@@ -12,6 +12,10 @@ Outside of that I love to work with my own STM32 and Arduino boards and see what
 
 Next I want to add secure boot (signature verification) to it.
 
+I also put up a cleaned up version of a Python tool I wrote during my internship that pulls detector locations out of a CAD layout and maps them to the column grid. The real drawings are confidential so it runs on made up data:
+
+**[cad-tag-grid-mapper](https://github.com/JoaquinWelch/cad-tag-grid-mapper)** - reads a DXF floor layout, finds every detector tag, figures out which grid square it's in, and exports it all to Excel
+
 ### Tools I use
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Arm](https://img.shields.io/badge/Arm_Assembly-0091BD?style=flat&logo=arm&logoColor=white) ![STM32](https://img.shields.io/badge/STM32-03234B?style=flat&logo=stmicroelectronics&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
